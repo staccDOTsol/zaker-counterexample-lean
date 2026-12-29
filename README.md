@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # zaker-counterexample-lean
 
 Standalone, zero-import Lean `4.37.1` formalization of the deterministic combinatorial, spectral, and numerical core of `arXiv:2612.32930` (Tao Wang and Baoyindureng Wu, *"Regular bipartite counterexamples to Zaker's conjecture on the Grundy number"*, December 2026).
